@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Attempt At Making A Food Ordering System</title>
+
+    <!-- font awesome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<!-- header section starts -->
+
+<header class="header">
+
+     <a href="#" class="logo"> <i class="fas fa-coffee cup"></i> North Star Cafe </a>
+
+<nav class="navbar">
+    <a href="#home">home</a>
+    <a href="#features">features</a>
+    <a href="#products">products</a>
+    <a href="#categories">categories</a>
+    <a href="#review">review</a>
+    <a href="#blogs">blogs</a>
+</nav>
+
+<div class="icons">
+    <div id="menu-btn" class="fas fa-bars"></div>
+    <div id="search-btn" class="fas fa-search"></div>
+    <div id="cart-btn" class="fas fa-shopping-cart"></div>
+    <div id="login-btn" class="fas fa-user"></div>
+</div>
+
+<form action="" class="search">
+    <input type="search" id="search-box" placeholder="search here...">
+    <label for="search-box" class="fas fa-search"></label>
+</form>
+
+<!-- header section ends -->
+
+<!-- Shopping cart dropdown -->
+    <div class="shopping-cart" id="shopping-cart">
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="images/cart-img-1.jpg" alt="iced coffee">
+            <div class="content">
+                <h3>iced coffee</h3>
+                <span class="price">$15.99</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="images/cart-img-2.jpg" alt="fresh bagels">
+            <div class="content">
+                <h3>fresh bagels</h3>
+                <span class="price">$12.99</span>
+                <span class="quantity">qty : 2</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="images/cart-img-3.jpg" alt="fresh croissant">
+            <div class="content">
+                <h3>fresh croissant</h3>
+                <span class="price">$8.99</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="images/cart-img-4.jpg" alt="milkshake">
+            <div class="content">
+                <h3>milkshakes</h3>
+                <span class="price">$9.99</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="images/cart-img-5.jpg" alt="cheeseburger">
+            <div class="content">
+                <h3>cheeseburger</h3>
+                <span class="price">$18.99</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+            <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="images/cart-img-6.jpg" alt="pasta">
+            <div class="content">
+                <h3>Italian Pasta</h3>
+                <span class="price">$16.99</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="total">Total : $83.94</div>
+        <a href="#" class="btn">Checkout</a>
+    </div>
+</header>
+
+<!-- Main content area -->
+<div class="main-content">
+    <h1 class="section-title">Our Menu</h1>
+    
+    <div class="products-grid">
+        <div class="product-card">
+            <img src="images/cart-img-1.jpg" alt="iced coffee">
+            <div class="card-content">
+                <h3>Premium Iced Coffee</h3>
+                <div class="price">$15.99</div>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/cart-img-2.jpg" alt="bagels">
+            <div class="card-content">
+                <h3>Fresh Bagels</h3>
+                <div class="price">$12.99</div>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/cart-img-3.jpg" alt="croissant">
+            <div class="card-content">
+                <h3>Buttery Croissant</h3>
+                <div class="price">$8.99</div>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/cart-img-4.jpg" alt="milkshake">
+            <div class="card-content">
+                <h3>Creamy Milkshake</h3>
+                <div class="price">$9.99</div>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/cart-img-5.jpg" alt="cheeseburger">
+            <div class="card-content">
+                <h3>Deluxe Cheeseburger</h3>
+                <div class="price">$18.99</div>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/cart-img-6.jpg" alt="pasta">
+            <div class="card-content">
+                <h3>Italian Pasta</h3>
+                <div class="price">$16.99</div>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- home section starts -->
+
+<section class="home" id="home">
+
+<div class="content">
+    <h3>fresh and <span>organic</span> products</h3>
+    <p>Experience the taste of freshness with our organic offerings, sourced directly from local farms to your table.</p>
+    <a href="#" class="btn">get yours now</a>
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- home section ends -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- custom js file link -->
+ <script src="js/script.js"></script>
+</body>
+</html>
